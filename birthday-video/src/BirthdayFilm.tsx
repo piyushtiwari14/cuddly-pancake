@@ -213,7 +213,7 @@ const OpeningScene: React.FC = () => {
             marginBottom: 16,
           }}
         >
-          December 18 • Special Edition
+          December 19 • Special Edition
         </div>
         <div
           style={{
