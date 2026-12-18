@@ -1,0 +1,8 @@
+node_modules/
+birthday-video/node_modules/
+birthday-video/.remotion/
+WhatsApp Image *.jpeg
+WhatsApp Video *.mp4
+.DS_Store
+Thumbs.db
+website/
